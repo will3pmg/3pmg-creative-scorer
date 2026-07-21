@@ -23,7 +23,7 @@ from openpyxl.utils import get_column_letter
 
 # ---------------- defaults ----------------
 DEF = {
- "langs": ["EN", "SP", "ES"],
+ "langs": ["EN","ES"],
  "styles": {
    "VIDEO": ["UGC","Testimonial","Commercial","BrandHero","HowTo","Explainer","Illustrated","AIGen",
              "EDU","ExampleSession","Mashup","Yapper","MotionGfx","StockVideo","GreenScreen","Founder",
